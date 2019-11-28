@@ -34,5 +34,11 @@ Fyrri fundur:
 Skipt var niður verkefnum og ákveðið var að Hildur myndi klára klasarit og Valdís myndi klára stöðurit. Sara og Pálína myndu vinna í notkunartilvikum í sameiningu.
 
 Seinni fundur:
-Þegar notkunartilvikin voru skoðuð kom í ljós að miklar breytingar þurfti að gera á wireframei. Einnig þurfti að gera miklar breytingar á þeim notkunartilvikum sem voru komnar og sameina þurfti margar kröfur. Þar sem klasaritið sem var gert á þriðjudeginum var engu líkara því sem átti að gera þurfti að gera klasarit uppá nýtt. 
+Þegar notkunartilvikin voru skoðuð kom í ljós að miklar breytingar þurfti að gera á wireframei. Einnig þurfti að gera miklar breytingar á þeim notkunartilvikum sem voru komnar og sameina þurfti margar kröfur. Þar sem klasaritið sem var gert á þriðjudeginum var engu líkara því sem átti að gera þurfti að gera klasarit uppá nýtt. Þegar allt var tilbúið var skýrslan sett saman.
+
+**Fimmtudagur**
+Fyrri fundur:
+Ákveðið var að nota næstu tvo daga í að læra python, þar sem enginn hópmeðlimanna hafði í raun notað python. Fyrri partur dagsins myndi fara í að læra í sitthvoru lagi það helsta og síðan hittast og gera verkefni saman.
+
+
 
