@@ -39,7 +39,7 @@ Seinni fundur:
 **Fimmtudagur**
 Fyrri fundur:
 Byrjað var að leggja lokahönd á skýrsluna, farið var yfir hana og séð til þess að ekkert vantaði.
-Síðan var ákveðið var að nota næstu tvo daga í að læra python, þar sem enginn hópmeðlimanna hafði í raun notað python. Fyrri partur dagsins myndi fara í að læra í sitthvoru lagi það helsta og síðan hittast og gera verkefni saman.
+Síðan var ákveðið var að nota næstu tvo daga í að læra python, þar sem enginn hópmeðlimanna hafði í raun notað python. Þegar skýrlsan var til var ákveðið að hópmeðlimir myndu læra í sitthvoru lagi það helsta og síðan hittast og gera verkefni saman.
 
 
 
