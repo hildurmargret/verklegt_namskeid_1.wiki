@@ -47,6 +47,7 @@ Læra á Python
 
 **Vika 2:**
 **Mánudagur**
+
 Fyrri fundur:
 Ætlum að byrja að forrita. Svo er fyrirlestur kl. 11:30.
 
