@@ -51,4 +51,5 @@ Læra á Python
 Fyrri fundur:
 Ætlum að byrja að forrita. Svo er fyrirlestur kl. 11:30.
 
-
+Seinni fundur:
+Náðum aðeins að byrja en github var aðeins að stíða okkur sem tafði okkur töluvert.
