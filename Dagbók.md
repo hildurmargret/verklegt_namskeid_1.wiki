@@ -41,5 +41,13 @@ Fyrri fundur:
 Byrjað var að leggja lokahönd á skýrsluna, farið var yfir hana og séð til þess að ekkert vantaði.
 Síðan var ákveðið var að nota næstu tvo daga í að læra python, þar sem enginn hópmeðlimanna hafði í raun notað python. Þegar skýrlsan var til var ákveðið að hópmeðlimir myndu læra í sitthvoru lagi það helsta og síðan hittast og gera verkefni saman.
 
+**Föstudagur**
+Læra á Python
+
+
+**Vika 2:**
+**Mánudagur**
+Fyrri fundur:
+Ætlum að byrja að forrita. Svo er fyrirlestur kl. 11:30.
 
 
