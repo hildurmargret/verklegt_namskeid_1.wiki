@@ -59,6 +59,7 @@ Seinni fundur:
 Náðum aðeins að byrja en github var aðeins að stíða okkur sem tafði okkur töluvert.
 
 **Þriðjudagur**
+
 -Laga keyrsluvillu (Hildur og Valdís)
 -Setja main í föll (Pálína)
 -Búa til lesa og skrifa föll (Sara)
