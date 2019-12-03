@@ -46,6 +46,7 @@ Læra á Python
 
 
 **Vika 2:**
+
 **Mánudagur**
 Fyrirlestur kl. 12
 
