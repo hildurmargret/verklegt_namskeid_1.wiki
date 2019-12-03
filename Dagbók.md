@@ -16,7 +16,7 @@ Seinni fundur:
 Náðum ekki að klára dagsverkið okkar en skipulagið okkar var rúmt þannig náðum að bæta því við á þriðjudeginum. Ákveðið var að mæta kl. 8:30 daginn eftir. 
 
 **Þriðjudagur:**
-- Fyrirlestur kl. 11:30 og 12:00
+Fyrirlestur kl. 11:30 og 12:00
 - Klasarit (Valdís og Hildur)
 - Notendahópagreining - klára (Sara og Pálína)
 - Wireframe (Sara og Pálína
@@ -47,6 +47,7 @@ Læra á Python
 
 **Vika 2:**
 **Mánudagur**
+Fyrirlestur kl. 12
 
 Fyrri fundur:
 Ætlum að byrja að forrita. Svo er fyrirlestur kl. 11:30.
@@ -54,3 +55,13 @@ Fyrri fundur:
 
 Seinni fundur:
 Náðum aðeins að byrja en github var aðeins að stíða okkur sem tafði okkur töluvert.
+
+**Þriðjudagur**
+-Laga keyrsluvillu (Hildur og Valdís)
+-Setja main í föll (Pálína)
+-Búa til lesa og skrifa föll (Sara)
+Fyrirlestur kl. 14
+
+Fyrri fundur:
+Fórum yfir hvernig mánudagurinn gekk og komumst að þeirri niðurstöðu að skipta betur niður verkum sem við gerðum svo fyrir daginn í dag.
+
