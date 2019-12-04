@@ -76,6 +76,7 @@ Dagurinn gekk mjög vel og við náðum að komast vel áfram. Byrjaðar að vin
 
 - Vinna með skrá (Valdís og Hildur)
 - Setja glugga í föll + back takki (Sara og Pálína)
+- Setja inn dagsetningar (Sara og Pálína)
 
 Fyrri fundur:
 Við skiptum niður verkum og tókum stöðuna. Staðan okkar er frekar góð og komnar vel á vel en þurfum að passa að öll skilyrði í A kröfum séu réttar. 
