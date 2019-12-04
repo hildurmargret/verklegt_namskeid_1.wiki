@@ -68,3 +68,16 @@ Fyrirlestur kl. 14
 Fyrri fundur:
 Fórum yfir hvernig mánudagurinn gekk og komumst að þeirri niðurstöðu að skipta betur niður verkum sem við gerðum svo fyrir daginn í dag.
 
+Seinni fundur:
+Dagurinn gekk mjög vel og við náðum að komast vel áfram. Byrjaðar að vinna með skrárar og aðalvalmyndin komin upp. Ákváðáðum að mæta kl. 9 daginn daginn eftir. 
+
+
+**Þriðjudagur**
+
+-Vinna með skrá (Valdís og Hildur)
+- Setja glugga í föll + back takki (Sara og Pálína)
+
+Fyrri fundur:
+Við skiptum niður verkum og tókum stöðuna. Staðan okkar er frekar góð og komnar vel á vel en þurfum að passa að öll skilyrði í A kröfum séu réttar. 
+
+Seinni fundur:
