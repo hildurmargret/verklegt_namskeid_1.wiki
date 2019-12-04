@@ -74,7 +74,7 @@ Dagurinn gekk mjög vel og við náðum að komast vel áfram. Byrjaðar að vin
 
 **Þriðjudagur**
 
--Vinna með skrá (Valdís og Hildur)
+- Vinna með skrá (Valdís og Hildur)
 - Setja glugga í föll + back takki (Sara og Pálína)
 
 Fyrri fundur:
