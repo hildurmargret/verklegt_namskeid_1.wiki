@@ -60,9 +60,9 @@ Náðum aðeins að byrja en github var aðeins að stíða okkur sem tafði okk
 
 **Þriðjudagur**
 
--Laga keyrsluvillu (Hildur og Valdís)
--Setja main í föll (Pálína)
--Búa til lesa og skrifa föll (Sara)
+- Laga keyrsluvillu (Hildur og Valdís)
+- Setja main í föll (Pálína)
+- Búa til lesa og skrifa föll (Sara)
 Fyrirlestur kl. 14
 
 Fyrri fundur:
