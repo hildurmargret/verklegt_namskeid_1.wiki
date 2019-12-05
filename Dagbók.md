@@ -82,3 +82,18 @@ Fyrri fundur:
 Við skiptum niður verkum og tókum stöðuna. Staðan okkar er frekar góð og komnar vel á vel en þurfum að passa að öll skilyrði í A kröfum séu réttar. 
 
 Seinni fundur:
+Vorum mjög ánægðar með daginn. Náðum allar að byrja að vinna með skjölin.
+
+
+**Miðvikudagur**
+
+- geta séð áfangastaði hvers starfsmanns fyrir hvern dag (Hildur og Valdís)
+- listað alla flugmenn sem hafa leyfi á ákveðna flugvélategund (Pálína)
+- listað alla flugmenn raðað eftir flugvélategund (Pálína)
+- lista áfangastað (Sara)
+
+Fyrri fundur:
+skiptum niður verkum og ætlum að halda áfram að lesa úr skránum sem voru gefnar.
+
+
+
