@@ -72,7 +72,7 @@ Seinni fundur:
 Dagurinn gekk mjög vel og við náðum að komast vel áfram. Byrjaðar að vinna með skrárar og aðalvalmyndin komin upp. Ákváðáðum að mæta kl. 9 daginn daginn eftir. 
 
 
-**Þriðjudagur**
+**Miðvikudagur**
 
 - Vinna með skrá (Valdís og Hildur)
 - Setja glugga í föll + back takki (Sara og Pálína)
@@ -85,7 +85,7 @@ Seinni fundur:
 Vorum mjög ánægðar með daginn. Náðum allar að byrja að vinna með skjölin.
 
 
-**Miðvikudagur**
+**Fimmtudagur**
 
 - geta séð áfangastaði hvers starfsmanns fyrir hvern dag (Hildur og Valdís)
 - listað alla flugmenn sem hafa leyfi á ákveðna flugvélategund (Pálína)
