@@ -63,7 +63,7 @@ Náðum aðeins að byrja en github var aðeins að stíða okkur sem tafði okk
 - Laga keyrsluvillu (Hildur og Valdís)
 - Setja main í föll (Pálína)
 - Búa til lesa og skrifa föll (Sara)
-Fyrirlestur kl. 14
+- Fyrirlestur kl. 14
 
 Fyrri fundur:
 Fórum yfir hvernig mánudagurinn gekk og komumst að þeirri niðurstöðu að skipta betur niður verkum sem við gerðum svo fyrir daginn í dag.
