@@ -111,6 +111,8 @@ Fyrri fundur:
 
 Markmið dagsins er að klára flest allar A kröfur. Við settum í upphafi allar A, B og C kröfur saman í to do lista og höfum unnið í þeim jafn og þétt svo við erum búnar með smá af A, smá af B og smá af C.
 
+Seinni fundur:
 
+Náðum að gera slatta í dag. Erum nánast búnar með allar A kröfurnar en lentum í basli með að update-a skrárnar sem eru nú þegar til staðar. 
 
 
