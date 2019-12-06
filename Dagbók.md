@@ -105,7 +105,7 @@ Náðum að gera töluvert meira en búist var við og dagurinn gekk mjög vel.
 - Bæta við skrár (Pálína)
 - Skorður í flugnúmerum (Hildur)
 - Vinnuferðir (Valdís)
-- Fara yfir skorður (Sara)
+- Fara yfir skorður og gera openaFile fall(Sara)
 
 Fyrri fundur:
 
