@@ -96,4 +96,21 @@ Fyrri fundur:
 skiptum niður verkum og ætlum að halda áfram að lesa úr skránum sem voru gefnar.
 
 
+Seinni fundur:
+Náðum að gera töluvert meira en búist var við og dagurinn gekk mjög vel. 
+
+
+**Fimmtudagur**
+
+- Bæta við skrár (Pálína)
+- Skorður í flugnúmerum (Hildur)
+- Vinnuferðir (Valdís)
+- Fara yfir skorður (Sara)
+
+Fyrri fundur:
+
+Markmið dagsins er að klára flest allar A kröfur. Við settum í upphafi allar A, B og C kröfur saman í to do lista og höfum unnið í þeim jafn og þétt svo við erum búnar með smá af A, smá af B og smá af C.
+
+
+
 
