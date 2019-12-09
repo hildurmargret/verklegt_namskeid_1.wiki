@@ -116,3 +116,13 @@ Seinni fundur:
 Náðum að gera slatta í dag. Erum nánast búnar með allar A kröfurnar en lentum í basli með að update-a skrárnar sem eru nú þegar til staðar. 
 
 
+**Vika 3:**
+
+
+**Mánudagur**
+- Destinations(Sara)
+- Get Staff (Valdís og Hildur)
+- Airplane og staff (Pálína)
+
+Fyrri fundur:
+Komumst að því seint á föstudaginn að við vorum að setja kóðan okkar upp vitlaust svo mánudagurinn fer í að laga það. Við skiptum hlutverkum á milli okkar sein og sjá má hér að ofan. 
