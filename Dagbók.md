@@ -125,4 +125,18 @@ Náðum að gera slatta í dag. Erum nánast búnar með allar A kröfurnar en l
 - Airplane og staff (Pálína)
 
 Fyrri fundur:
-Komumst að því seint á föstudaginn að við vorum að setja kóðan okkar upp vitlaust svo mánudagurinn fer í að laga það. Við skiptum hlutverkum á milli okkar sein og sjá má hér að ofan. 
+Komumst að því seint á föstudaginn að við vorum að setja kóðan okkar upp vitlaust svo mánudagurinn fer í að laga það. Við skiptum hlutverkum á milli okkar sein og sjá má hér að ofan.
+
+Seinni fundur:
+Unnum langt frameftir til að ná að laga allann kóðan áður en við förum heim. Ákváðum að hittast kl. 8 daginn eftir og fara heim í hádeginu útaf óveðri.
+
+ 
+
+**Þriðjudagur:**
+
+Fyrri fundur:
+Skiptum niður verkum til að vinna í fram að hádegi og ætlum svo heim útaf óveðrinu. Við ætlum að vera í sambandi á facebook og allir að vinna í þessu heima. 
+
+Seinni fundur:
+Náðu að klára mörg verkefni og unnum langt frameftir til að klára sem mest. Við viljum geta farið sem fyrst í að gera videoið og skýrlsuna.
+
