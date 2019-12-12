@@ -140,3 +140,17 @@ Skiptum niður verkum til að vinna í fram að hádegi og ætlum svo heim útaf
 Seinni fundur:
 Náðu að klára mörg verkefni og unnum langt frameftir til að klára sem mest. Við viljum geta farið sem fyrst í að gera videoið og skýrlsuna.
 
+
+**Miðvikudagur:**
+
+Fyrri fundur:
+Lentum í því að vera að finna margar villur í kerfinu undir lokin í gær og farið verður í að laga þær. Við misstum aðeins yfirsýnina yfir hvaðer búið og hvað ekki svo við settum upp to-do lista sem við deildum með hvorri annarri á netinu. Hver meðlimur ætlar að taka eitt verkefni að sér og haka við þegar því er lokið. 
+
+Seinni fundur:
+Unnum langt frameftir því við náðum ekki að klára nógu mikið af verkefnum á listanum. Ætlum að hittast snemma á morgun.
+
+
+**Fimmtudagur:**
+
+Fyrri fundur:
+Í dag ætlum við að klára allar kröfur á kröfulistanum og komast sem lengst með skýrlsuna. Ætlum að halda áfram með sama system og í gær með to do listann okkar.
