@@ -154,3 +154,15 @@ Unnum langt frameftir því við náðum ekki að klára nógu mikið af verkefn
 
 Fyrri fundur:
 Í dag ætlum við að klára allar kröfur á kröfulistanum og komast sem lengst með skýrlsuna. Ætlum að halda áfram með sama system og í gær með to do listann okkar.
+
+Seinni fundur:
+Dagurinn fór ansi mikið í að debugga kóðann og allt tók lengri tíma en áætlað var. Þetta hefst samt allt á endanum.
+
+**Föstudagur**
+
+Fyrri fundur:
+Sara fer í video gerð. Valdís og Hildur fara í að klára debugga allan kóðann. Pálína fer í skýrlugerð og uppfæra klasaritið.
+
+Seinni fundur:
+Loksins allt að hafast. Meistari Sara búin með video, kóði reddí erum að vinna í því að laga slóða svo hægt sé að skila þessu. Búið er að commenta kóðann og allir meistarar á heimleið fljótlega.
+
